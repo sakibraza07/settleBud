@@ -1,4 +1,4 @@
-# SplitSense
+# settleBud
 
 A group expense-splitting app, similar to Splitwise. Friends create a group, log shared expenses, see who owes whom, and record settle-up payments.
 
